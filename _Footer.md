@@ -1,1 +1,1 @@
-> [@Evoleo](github.com/evolutionleo) 2021
+Join my [Discord Server](https://discord.gg/WRsgumM2T6)!

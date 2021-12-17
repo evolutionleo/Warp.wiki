@@ -1,6 +1,6 @@
-Welcome to the GM-Online-Framework wiki!
+## Welcome to the GM-Online-Framework wiki!
+
+## [Getting Started](../Getting-Started)
 
 
 🚧 ! Docs are under construction ! 🚧 
-
-Coming soon (I hope)

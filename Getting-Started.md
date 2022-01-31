@@ -8,8 +8,8 @@
 **1\) Download the files**
 Choose one:
 - **Run `npx create-gmof-app` in the terminal [Recommended]**
-- (OR) Download and unpack the .zip files from the [latest release](https://github.com/evolutionleo/GM-Online-Framework/releases/latest) - one for server and one for client
-- (OR) Download and unpack the .zip files from the [Releases/](https://github.com/evolutionleo/GM-Online-Framework/tree/main/Release) folder
+- (OR) Download and unpack the .zip files from the [latest release](https://github.com/evolutionleo/Warp/releases/latest) - one for server and one for client
+- (OR) Download and unpack the .zip files from the [Releases/](https://github.com/evolutionleo/Warp/tree/main/Release) folder
 
 **2\) Install the dependencies**
 - Navigate to the server folder
